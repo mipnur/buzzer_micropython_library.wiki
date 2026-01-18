@@ -1,4 +1,4 @@
-# 📢 Passive Buzzer Library (MicroPython)
+# Passive Buzzer Library (MicroPython)
 
 Welcome to the **Passive Buzzer Library** Wiki.
 
@@ -11,11 +11,11 @@ The library supports:
 - Musical note constants
 - Timing constants for note duration
 
-📦 Examples adapted for Raspberry Pi Pico are included in the repository.
+  Examples adapted for Raspberry Pi Pico are included in the repository.
 
 ---
 
-## 📌 Features
+## Features
 
 - PWM-based sound generation
 - Musical note constants (Do, Re, Mi…)
@@ -25,7 +25,7 @@ The library supports:
 
 ---
 
-## 📂 Documentation Index
+## Documentation Index
 
 - Hardware Setup
 - Library API
