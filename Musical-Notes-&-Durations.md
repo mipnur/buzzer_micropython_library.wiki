@@ -26,7 +26,7 @@ la_ = 466
 And this are the duration in seconds of the note:
 
 ```python
-Time in seconds
+#Time in seconds
 black = 0.4     # Quarter note
 white = 0.8     # Half note
 white_p = 1.2   # Dotted half note
