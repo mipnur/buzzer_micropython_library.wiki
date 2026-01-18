@@ -4,14 +4,18 @@
 ## Constructor
 
 
-`buz = buzzer(14)`
+```python
+buz = buzzer(14)
+```
 
 This creates a buzzer object using a PWM-capable GPIO pin.
 
 ---
 ## Method: tone()
 
-`tone(note, duty, duration)`
+```python
+tone(note, duty, duration)
+```
 
 This plays a single tone, and has this parameters:
 
@@ -25,7 +29,7 @@ This plays a single tone, and has this parameters:
 ---
 ## Method: melody()
 
-`melody(notes, duty, durations, pause)`
+`melody(note, duty, duration, dura)`
 
 This plays a sequence of notes and has these parameters:
 
